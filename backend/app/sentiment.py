@@ -96,3 +96,5 @@ class SentimentService:
 @lru_cache(maxsize=1)
 def get_sentiment_service() -> SentimentService:
     return SentimentService()
+
+

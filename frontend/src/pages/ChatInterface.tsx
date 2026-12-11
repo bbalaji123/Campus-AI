@@ -40,6 +40,16 @@ interface Message {
   timestamp: Date
   sentiment?: 'positive' | 'negative' | 'neutral'
   confidence?: number
+  route?: 'AUTO' | 'VERIFY' | 'HUMAN' | string
+  trust?: number
+  factors?: {
+    E?: number
+    C?: number
+    R?: number
+    S?: number
+  }
+  source?: string
+  ticket?: string | null
   sourceQuestion?: string
   feedbackVote?: 'up' | 'down'
 }
@@ -65,7 +75,7 @@ const QUICK_REPLIES = [
 ]
 
 const API_BASE_URL = import.meta.env.VITE_AI_API_URL || 'http://localhost:8000'
-const APP_API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5001/api'
+const APP_API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api'
 const RAG_FALLBACK_THRESHOLD = Number(import.meta.env.VITE_RAG_CONFIDENCE_THRESHOLD || 0.45)
 
 type LanguageCode = 'en' | 'hi' | 'te'
@@ -157,6 +167,18 @@ const mapSpeechError = (errorCode: string) => {
 
 const formatTime = (date: Date) => {
   return date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+}
+
+const formatScore = (value?: number) => {
+  if (typeof value !== 'number' || Number.isNaN(value)) return '—'
+  return `${(value * 100).toFixed(1)}%`
+}
+
+const routeColor = (route?: string): 'success' | 'warning' | 'error' | 'default' => {
+  if (route === 'AUTO') return 'success'
+  if (route === 'VERIFY') return 'warning'
+  if (route === 'HUMAN') return 'error'
+  return 'default'
 }
 
 const URL_PATTERN = /(https?:\/\/[^\s]+)/gi
@@ -459,7 +481,20 @@ const ChatInterface: React.FC = () => {
       }
     }
 
-    await audio.play()
+    try {
+      await audio.play()
+    } catch (playError) {
+      URL.revokeObjectURL(audioUrl)
+      if (currentAudioRef.current === audio) {
+        currentAudioRef.current = null
+      }
+
+      if (playError instanceof DOMException && playError.name === 'AbortError') {
+        return
+      }
+
+      throw playError
+    }
   }
 
   const handleSendMessage = async (overrideText?: string) => {
@@ -511,6 +546,11 @@ const ChatInterface: React.FC = () => {
         timestamp: new Date(),
         sentiment: payload?.sentiment,
         confidence: botConfidence,
+        route: payload?.route,
+        trust: typeof payload?.trust === 'number' ? payload.trust : undefined,
+        factors: payload?.factors,
+        source: payload?.source,
+        ticket: payload?.ticket ?? null,
         sourceQuestion: outgoing,
       }
 
@@ -820,6 +860,87 @@ const ChatInterface: React.FC = () => {
                     <Typography variant="body2" component="div" sx={{ whiteSpace: 'pre-wrap', wordBreak: 'break-word' }}>
                       {renderMessageText(message.text, isUser)}
                     </Typography>
+                    {!isUser && message.sourceQuestion && (
+                      <Box
+                        sx={{
+                          mt: 1.25,
+                          pt: 1,
+                          borderTop: '1px solid',
+                          borderColor: '#e2e8f0',
+                          minWidth: { xs: 220, sm: 330 },
+                        }}
+                      >
+                        <Stack direction="row" spacing={0.75} alignItems="center" flexWrap="wrap" useFlexGap>
+                          <Typography variant="caption" sx={{ fontWeight: 700, color: '#334155' }}>
+                            Trust assessment
+                          </Typography>
+                          {message.route && (
+                            <Chip
+                              size="small"
+                              label={
+                                message.route === 'AUTO'
+                                  ? 'AUTO AI'
+                                  : message.route === 'VERIFY'
+                                    ? 'AI + VERIFY'
+                                    : message.route
+                              }
+                              color={routeColor(message.route)}
+                              variant="filled"
+                            />
+                          )}
+                        </Stack>
+                        <Stack
+                          direction="row"
+                          spacing={1.25}
+                          flexWrap="wrap"
+                          useFlexGap
+                          sx={{ mt: 0.75 }}
+                        >
+                          <Typography variant="caption" color="text.secondary">
+                            Model confidence: <strong>{formatScore(message.confidence)}</strong>
+                          </Typography>
+                          <Typography variant="caption" color="text.secondary">
+                            Trust: <strong>{formatScore(message.trust)}</strong>
+                          </Typography>
+                        </Stack>
+                        {message.factors && (
+                          <Stack
+                            direction="row"
+                            spacing={1}
+                            flexWrap="wrap"
+                            useFlexGap
+                            sx={{ mt: 0.5 }}
+                          >
+                            <Typography variant="caption" color="text.secondary">
+                              E Evidence: <strong>{formatScore(message.factors.E)}</strong>
+                            </Typography>
+                            <Typography variant="caption" color="text.secondary">
+                              C Confidence: <strong>{formatScore(message.factors.C)}</strong>
+                            </Typography>
+                            <Typography variant="caption" color="text.secondary">
+                              R Risk: <strong>{formatScore(message.factors.R)}</strong>
+                            </Typography>
+                            <Typography variant="caption" color="text.secondary">
+                              S Source: <strong>{formatScore(message.factors.S)}</strong>
+                            </Typography>
+                          </Stack>
+                        )}
+                        {message.source && (
+                          <Typography
+                            variant="caption"
+                            component="div"
+                            sx={{ mt: 0.5, color: '#64748b', overflowWrap: 'anywhere' }}
+                          >
+                            Source: {message.source}
+                          </Typography>
+                        )}
+                        {message.ticket && (
+                          <Typography variant="caption" component="div" sx={{ mt: 0.5, color: '#b91c1c' }}>
+                            Human review ticket: {message.ticket}
+                          </Typography>
+                        )}
+                      </Box>
+                    )}
                     <Stack
                       direction="row"
                       spacing={1}

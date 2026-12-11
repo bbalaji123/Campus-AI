@@ -1,18 +1,9 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import { CssBaseline, GlobalStyles, ThemeProvider, createTheme } from '@mui/material'
-import App from './App.tsx'
+import App from './App'
+import { ThemeModeContext, type ThemeMode } from './ThemeModeContext'
 import './index.css'
-
-export type ThemeMode = 'light' | 'dark'
-
-export const ThemeModeContext = React.createContext<{
-  mode: ThemeMode
-  toggleMode: () => void
-}>({
-  mode: 'light',
-  toggleMode: () => undefined,
-})
 
 const AppThemeProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [mode, setMode] = React.useState<ThemeMode>(() => {

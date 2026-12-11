@@ -1,300 +1,457 @@
-Vignan's Foundation for Science, Technology and Research is a deemed university located in Guntur, Andhra Pradesh.
-Vignan University is situated near Guntur in the state of Andhra Pradesh.
-The university campus of Vignan is located in a peaceful environment suitable for academic learning.
-For further information visit this website:- https://vignan.ac.in/newvignan/admissions.php
-
-The overall fee structure for computer science department is 2,60,000 per year.
-
-Vignan University offers undergraduate, postgraduate, and doctoral programs.
-Students can pursue B.Tech, M.Tech, MBA, MCA, and PhD programs at Vignan University.
-The university provides courses in engineering, management, computer applications, and sciences.
-For further information visit this website:- https://vignan.ac.in/newvignan/admissions.php
-
-Engineering programs at Vignan include specializations like Computer Science, Artificial Intelligence, Mechanical Engineering, Civil Engineering, and Electronics.
-Students can choose different branches of engineering based on their interests and eligibility.
-
-Admissions to Vignan University are based on entrance exams and merit.
-Students may qualify through exams like VITEEE, JEE Main, or other accepted entrance tests.
-The admission process depends on academic performance and entrance exam scores.
-
-The admission cycle usually starts in June and continues until August.
-Students are advised to apply early to secure seats in preferred courses.
-
-The hostel fee at Vignan University is approximately 95,000 rupees per year for non-AC rooms.
-The cost of hostel accommodation is around 95,000 annually for standard rooms.
-Students staying in non-air-conditioned hostels pay nearly 95k per year.
-
-The hostel fee for air-conditioned rooms is approximately 1,25,000 rupees per year.
-AC hostel rooms cost around 1.25 lakh per year for students.
-Students opting for AC facilities need to pay higher hostel charges.
-
-An additional registration fee of around 5,000 rupees is required for hostel admission.
-Hostel registration charges must be paid at the time of joining.
-
-The total hostel expenses may vary between 95,000 and 1,30,000 rupees per year.
-The overall cost of staying in the hostel depends on room type and facilities.
-
-Hostel fees can be paid semester-wise or annually based on university policies.
-Students may be allowed to pay hostel fees in installments.
-
-Vignan University provides separate hostel facilities for boys and girls.
-The campus has dedicated hostels for male and female students.
-
-The hostel accommodation capacity is more than 2,500 students.
-There are more than 1,500 beds for boys and around 1,300 beds for girls.
-
-The hostel rooms are available in single, double, and shared occupancy types.
-Students can select rooms based on availability and budget.
-
-The hostels provide 24/7 security and surveillance for student safety.
-Security personnel are available round the clock inside the hostel premises.
-
-Medical facilities are available for hostel students.
-Doctors and first aid services are accessible within the campus.
-
-Ambulance services are available at all times for emergency situations.
-Students can access emergency medical support when needed.
-
-The hostel mess provides hygienic and nutritious food.
-Students are served quality meals prepared under strict hygiene standards.
-
-The food provided in hostels is mainly vegetarian.
-Special dietary needs may be considered in some cases.
-
-Students staying in hostels must follow rules and regulations set by wardens.
-Discipline is strictly maintained in hostel premises.
-
-The university campus has modern infrastructure with advanced laboratories.
-Students have access to well-equipped labs for practical learning.
-
-Classrooms are equipped with smart boards and digital teaching facilities.
-ICT-enabled classrooms enhance the learning experience.
-
-The university library is well-stocked with books, journals, and research materials.
-Students can access both physical and digital resources in the library.
-
-The library operates for extended hours to support student learning.
-Students can study in the library during working hours and extended timings.
-
-The campus provides high-speed internet and Wi-Fi facilities.
-Students can access online resources and research materials easily.
-
-Vignan University encourages participation in extracurricular activities.
-Students can join clubs related to technical, cultural, and sports activities.
-
-Various student clubs help in skill development and personality growth.
-Students can engage in innovation, leadership, and teamwork activities.
-
-The university conducts technical events, cultural fests, and workshops regularly.
-Students can participate in hackathons, seminars, and competitions.
-
-Vignan University has a dedicated placement cell to support students.
-The placement department trains students for interviews and job readiness.
-
-Top companies visit Vignan University for campus placements.
-Students get opportunities to work in reputed national and international companies.
-
-The highest placement package at Vignan University can reach up to 20 LPA or more.
-Students may receive high salary offers depending on skills and performance.
-
-The average placement package varies across different branches and courses.
-Students from computer science and IT branches often receive higher packages.
-
-The university provides training in aptitude, communication, and technical skills.
-Placement training starts early to prepare students for job opportunities.
-
-Internship opportunities are provided to students during their course.
-Students gain practical industry experience through internships.
-
-Vignan University has collaborations with industries and international institutions.
-The university promotes research and innovation among students.
-
-Students are encouraged to participate in research projects and publications.
-Innovation and creativity are supported through various initiatives.
-
-The campus environment is designed to support academic excellence.
-Students experience a balanced life of academics and extracurricular activities.
-
-Vignan University focuses on holistic development of students.
-The university aims to build skills, knowledge, and character in students.
-
-Transportation facilities are available for day scholars.
-Buses operate from nearby cities and towns to the campus.
-
-The campus provides a safe and comfortable environment for students.
-Student well-being is a priority for the university administration.
-
-The university organizes orientation programs for new students.
-Freshers are introduced to campus life and academic structure.
-
-Students can approach faculty members for academic guidance.
-Teachers provide mentorship and support to students.
-
-Vignan University maintains discipline and academic standards.
-Students are expected to follow university rules and code of conduct.
-
-To apply for scholarships: 
-visit this link and follow the steps:-
-http://160.187.169.12/student/scholarshipeligibilitynext22.jsp 
-1. Complete the scholarship application form online, 
-2. Submit required documents (transcripts, essays, recommendation letters), 
-3. Meet the eligibility criteria (GPA requirements, enrollment status), 
-4. Apply before deadlines (typically March 15th for fall semester).
-Merit-based and need-based scholarships are available.
-
-
-Eligibility of scholarship is  the student scores more than 7CGPA in the semester exams.
-
-
-A course is an academic subject that a student studies as part of their program.
-
-A course can include theory classes, laboratory sessions, tutorials, and project work.
-
-course are calculated based on the completeion of subject
-
-Courses are designed to provide knowledge and practical skills in a specific subject.
-
-Each subject that a student studies in a semester is considered a course.
-
-Courses may be theoretical, practical, or a combination of both theory and lab work.
-
-Credits are a measure of the academic workload assigned to a course.
-
-Credits indicate how much time and effort a student needs to complete a course.
-
-The number of credits reflects the number of instructional hours per week.
-
-Credits are used to evaluate student progress in their academic program.
-
-Students must earn required credits to complete their degree.
-
-One credit is typically equal to one hour of lecture per week.
-
-One hour of classroom teaching per week is considered one credit.
-
-Two hours of laboratory work per week are usually equal to one credit.
-
-Practical sessions of two hours duration per week count as one credit.
-
-Tutorial sessions may also be considered as one credit depending on course design.
-
-Students earn credits only after successfully completing a course.
-
-Credits are awarded when a student passes the course evaluation.
-
-Students must complete all assessments to earn credits for a course.
-
-If a student fails a course, they will not receive the credits for that course.
-
-Students can earn credits from academic and non-academic activities.
-
-Credits can be earned through co-curricular and extracurricular activities.
-
-Activities like NCC, NSS, sports, yoga, music, and dance can provide additional credits.
-
-Students can gain credits by participating in university-approved activities.
-
-Participation in events and competitions can contribute to credit earning.
-
-Add-on credits are additional credits earned beyond the regular curriculum.
-
-Add-on credits are given for participating in extra activities or skill-based programs.
-
-Students can earn add-on credits through workshops, certifications, and extracurricular activities.
-
-These credits help students gain additional qualifications along with their degree.
-
-Add-on credits enhance a student’s overall academic profile.
-
-Students can use add-on credits to pursue honors or minor degrees.
-
-Students can convert their regular degree into an honors degree by earning extra credits.
-
-Add-on credits can be used to qualify for research-based programs.
-
-Students can also obtain add-on diplomas or certifications using extra credits.
-
-vardha a unique character in salaar movie, an epic 
-
-Students have the option to pursue a dual degree program.
-
-A dual degree allows a student to study two degrees together. 
-
-my chelli name is anuhya..
-
-Students can combine B.Tech with MBA or M.Tech as a dual degree.
-
-The dual degree program usually extends the duration of study by one year.
-
-Students must meet specific credit requirements to enroll in a dual degree.
-
-Students need to maintain good academic performance to continue in dual degree programs.
-
-Students can upgrade from a regular B.Tech to a dual degree program.
-
-Dual degree programs provide both undergraduate and postgraduate qualifications.
-
-Students benefit from enhanced career opportunities through dual degree programs.
-
-To complete a degree, students must follow a structured credit system.
-
-Students must register for courses at the beginning of each semester.
-
-Students should first pay their tuition fees before course registration.
-
-After fee payment, students need to collect the course registration form.
-
-Students must fill in academic details in the registration form.
-
-Students must submit the form to the faculty advisor or counselor.
-
-After submission, students receive confirmation of course registration.
-
-Students can attend classes only after completing course registration.
-
-Students are advised to complete course registration before the deadline.
-
-Late registration may result in loss of attendance.
-
-Students must maintain a minimum attendance percentage to appear for exams.
-
-Course registration is linked with semester assessments.
-
-Students do not need separate registration for internal assessments.
-
-Students registering for supplementary exams must follow a different process.
-
-The credit system helps in tracking student academic progress.
-
-Students accumulate credits semester by semester.
-
-The total credits earned determine eligibility for graduation.
-
-Students must complete required credits to receive their degree.
-
-Credit-based education allows flexibility in learning.
-
-Students can choose elective courses to earn credits.
-
-Elective courses help students specialize in their area of interest.
-
-Students can balance academic and extracurricular activities through credit system.
-
-The credit system encourages participation in skill development activities.
-
-Students can improve their academic profile by earning additional credits.
-
-The university evaluates student performance based on credits and grades.
-
-Grades are assigned based on marks obtained in assessments.
-
-Credits and grades together determine the final academic performance.
-
-Students must maintain minimum credits each semester.
-
-Failure to maintain credits may delay graduation.
-
-Students should regularly check their credit status through the student portal.
-
-
-dr. lavu rataiah is the chairman of the vignan university
+-----
+CATEGORY: General
+TOPIC: About Vignan University (VFSTR) - Overview
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan's Foundation for Science, Technology and Research (VFSTR), commonly called Vignan University or Vignan, is a Deemed to be University located at Vadlamudi, Guntur, Andhra Pradesh, India (PIN 522213). The university is recognized by UGC, AICTE and the Pharmacy Council of India. The website describes it as having four decades of excellence and states the university was established in 2008. It empowers first-generation learners, with over 60% of students coming from farming families. The campus is spread over 42 acres of greenery near Guntur. Key numbers shown on the website: 60+ programs, 835+ faculty, 12,000+ students (12k+) and 85% placements. The university is also known as VFSTR, Vignan Guntur and Vignan Deemed University. It also has an off-campus in Hyderabad.
+
+-----
+CATEGORY: General
+TOPIC: History and Genesis of Vignan
+SOURCE: https://vignan.ac.in/newvignan/aboutus.php
+Vignan's journey began in 1997, when Vignan Engineering College, the first campus, was established at Vadlamudi. It was founded under the Vignan Educational Trust, brought to life by the vision of Dr. Lavu Rathaiah, the driving force behind Vignan's legacy. Vignan's Foundation for Science, Technology and Research (Deemed to be University) later grew from this college; the home page states the university was established in 2008.
+
+-----
+CATEGORY: General
+TOPIC: Vignan University Vision
+SOURCE: https://vignan.ac.in/newvignan/aboutus.php
+Vision of Vignan University (VFSTR): To evolve into a centre of excellence in Science and Technology through creative and innovative practices in teaching-learning, towards promoting academic achievement and research excellence, to produce internationally accepted, competitive and world class professionals who are psychologically strong and emotionally balanced, imbued with social consciousness and ethical values.
+
+-----
+CATEGORY: General
+TOPIC: Vignan University Mission
+SOURCE: https://vignan.ac.in/newvignan/aboutus.php
+Mission of Vignan University (VFSTR): To provide high quality academic programmes, training activities, research facilities and opportunities supported by continuous industry-institute interaction, aimed at promoting employability, entrepreneurship, leadership and research aptitude among students, and to contribute to the economic and technological development of the region, state and nation.
+
+-----
+CATEGORY: General
+TOPIC: Contact Details and Address of Vignan University
+SOURCE: https://vignan.ac.in/newvignan/contact.php
+Address of Vignan University: Vignan's Foundation for Science, Technology and Research (Deemed to be University), Vadlamudi, Guntur - 522213, Andhra Pradesh, India. General email: info@vignan.ac.in. Phone: 0863-2344700 / 0863-2344701. Official website: https://vignan.ac.in/newvignan/. Admissions website: https://admissions.vignan.ac.in. International admissions website: https://internationaladmission.vignan.ac.in/. Student portal (ERP): https://erp.vignan.ac.in/student/.
+
+-----
+CATEGORY: Administration
+TOPIC: Management and Top Administration of Vignan University
+SOURCE: https://vignan.ac.in/newvignan/aboutus.php
+Management of Vignan University: Dr. Lavu Rathaiah is the Chairman. Lavu Sri Krishna Devarayalu is the Vice Chairman. Administration: Dr. Pavuluri Subba Rao is the Chancellor. Prof. K. V. Krishna Kishore is the Vice-Chancellor (in-charge). Prof. P. M. V. Rao is the Registrar. Dr. Koorapati Meghana is the Chief Executive Officer (CEO) of Vignan University. NOTE: some council tables on the About page still list Prof. P. Nagabhushan as Vice-Chancellor; the About page header and the phone directory list Prof. K. V. Krishna Kishore as Vice-Chancellor (i/c).
+
+-----
+CATEGORY: Administration
+TOPIC: Vice-Chancellor and Registrar Contact
+SOURCE: https://vignan.ac.in/newvignan/directory.php
+Vice-Chancellor (i/c) of Vignan University: Prof. K. V. Krishna Kishore, phone 0863-2344700, extension 1005, email vc@vignan.ac.in. Registrar of Vignan University: Prof. P. M. V. Rao, phone 0863-2344700, extension 1008, email registrar@vignan.ac.in.
+
+-----
+CATEGORY: Administration
+TOPIC: Central Deans of Vignan University and Their Contacts
+SOURCE: https://vignan.ac.in/newvignan/directory.php
+Central Deans at Vignan University (extension, email): Dean R&D - Prof. D. Venkatesulu (ext 1781, dean_res@vignan.ac.in). Dean IQAC - Dr. M. Ramakrishna (ext 1139, dean_iqac@vignan.ac.in). Dean Infrastructure, Planning and Monitoring - Dr. Sk. Jakeer Hussain (ext 1783, dean_pm@vignan.ac.in). Dean Faculty Affairs and Academics, Assessment and Awards - Dr. Vijaya Ramu Dirisala (ext 1135, dean_fa@vignan.ac.in). Dean Admissions - Dr. K. V. Krishna Kishore (ext 1602, dean_adm@vignan.ac.in). Dean Student Affairs and Chairperson of Hostels - Dr. M. S. S. Rukmini (ext 1020, dean_sa@vignan.ac.in). Dean Promotions and Collaborations - Prof. G. Srinivasa Rao (dean_pc@vignan.ac.in). Dean Technology Development - Dr. Y. Ravi Sekhar (ext 1018, dean_td@vignan.ac.in). Dean Training, Placement and Internship (T&P) - Mr. D. Vijay Krishna (ext 1137, dean_tnp@vignan.ac.in). Director Admissions - Mr. A. Gowri Shankar Rao (ext 1016, director_admissions@vignan.ac.in). Dean Faculty and Staff Development - Prof. B. Seetha Ramanjaneyulu (ext 1713). Dean International Students - Dr. Sharda Allamneni (ext 1030, dean_iso@vignan.ac.in). Controller of Examinations - Dr. P. Bangaraiah (ext 1091, coe_vfstr@vignan.ac.in). Director Industry Relations - Dr. Prasad Panda (ext 1608, director_ir@vignan.ac.in). Finance Officer - Mr. N. S. N. Murthy (ext 1028, fo@vignan.ac.in).
+
+-----
+CATEGORY: Administration
+TOPIC: Deans of Schools at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/directory.php
+School Deans at Vignan University: Dean, School of Core Engineering (Civil, Mechanical, Chemical, Textile Technology) - Dr. M. Rama Krishna (ext 1139, dean_scve@vignan.ac.in). Dean, School of Applied Sciences and Humanities - Dr. N. Srinivasu (ext 1034, dean_sash@vignan.ac.in). Dean, School of Electrical, Electronics and Communication Engineering - Dr. N. Usha Rani (ext 1784, dean_seec@vignan.ac.in). Dean, School of Law and Management - Dr. Kalpana Koneru (dean_slm@vignan.ac.in). Dean, School of Agriculture, Food Science and Technology - Dr. T. Ramesh Babu (ext 1081, dean_saft@vignan.ac.in). Dean, School of Biotechnology and Pharmaceutical Sciences - Dr. Vijaya Ramu Dirisala (ext 1012, dean_sbps@vignan.ac.in). Dean, School of Computing and Informatics - Prof. K. V. Krishna Kishore (ext 1602, dean_soci@vignan.ac.in). Director, Polytechnic Education (Diploma) - Dr. Susanta Kumar Satpathy (ext 1484, director_dpe@vignan.ac.in). Director, Center for Distance and Online Education (CDOE) - Dr. N. Veeranjaneyulu (ext 1550, director_cdoe@vignan.ac.in).
+
+-----
+CATEGORY: Administration
+TOPIC: Committees: Anti-Ragging, Discipline and Internal Compliance
+SOURCE: https://vignan.ac.in/newvignan/directory.php
+Committee heads at Vignan University: Chairperson of the University Discipline Committee - Dr. M. S. S. Rukmini (ext 1020, dean_sa@vignan.ac.in). Chairman of the Anti-Ragging Committee - Dr. N. Srinivasu (ext 1300, dean_sash@vignan.ac.in). Chairperson of the Internal Compliance Committee - Dr. N. Usha Rani (ext 1784, drnur_ece@vignan.ac.in). Anti-Ragging page: https://vignan.ac.in/newvignan/anti-ragging.php. Grievance redressal page (ARC and UDC complaint form): https://vignan.ac.in/newvignan/grievance.php.
+
+-----
+CATEGORY: Administration
+TOPIC: Administrative Officials (Registrar Office) Contacts
+SOURCE: https://vignan.ac.in/newvignan/directory.php
+Deputy and Assistant Registrars at Vignan University: Deputy Registrar and Head Media - Mr. A. Gouri Sankar Rao (ext 1790, headmedia@vignan.ac.in). Assistant Registrar (Maintenance) - Mr. K.J.N.V. Narasa Reddy (ext 1052, ar3@vignan.ac.in). Digital Media Manager - Mr. N. Gopi Sathya Srinivas (ext 1792, digital@vignan.ac.in). Assistant Registrar (HR) - Mr. G. Ravi Varma (ext 1058, ar_coord@vignan.ac.in). Assistant Registrar (General Administration) - Mrs. V. Yoga Bharathi (ext 1053, ar4@vignan.ac.in). Assistant Registrar (HR2) - Ms. P. D. S. Lalitha (ext 1058, ar_hr2@vignan.ac.in).
+
+-----
+CATEGORY: Departments
+TOPIC: Heads of Departments (HoD) at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/directory.php
+Heads of Departments at Vignan University as listed in the directory and Academic Council: HoD Computer Science and Engineering (CSE) - Dr. Venkatarama Phani Kumar Sistla (ext 1602). HoD Advanced Computer Science and Engineering (ACSE) - Dr. Deevi Radha Rani (ext 1633). HoD Information Technology (IT) - Dr. K. Sujatha (ext 1551). HoD Computer Applications (CA) - Dr. Kurra Santhi Sri. HoD Electronics and Communication Engineering (ECE) - Dr. T. Pitchaiah (ext 1702) in the directory; the Academic Council list shows Dr. Sarada Musala as HoD ECE and Dr. T. Pitchaiah as HoD Biomedical Engineering. HoD Electrical and Electronics Engineering (EEE) - Dr. Polamraju V. S. Sobhan (ext 1705). HoD Mechanical Engineering - T. Ch. Anil Kumar (ext 1509) in the directory. HoD Civil Engineering - Dr. P. Sundara Kumar (ext 1503). HoD Chemical Engineering - Dr. Popuri Ashok Kumar (ext 1744). HoD Biotechnology - Prof. T. C. Venkateswarulu (ext 1536). HoD Biomedical Engineering - Dr. Amit Kumar Singh (ext 1708) in the directory. HoD Management Studies (MBA) - Dr. Saritha Satpathy (ext 1408). HoD Pharmaceutical Sciences - Dr. Ch. Jithendra. HoD Chemistry - Prof. Koya Prabhakara Rao (ext 1740). HoD Physics - Prof. K. V. Madhuri. HoD Mathematics and Statistics - Dr. P. Sudam Sekhar (ext 1338). HoD English, Indian and Foreign Languages - Dr. Gomatam Mohana Charyulu (ext 1146). HoD Social Sciences and Humanities - Dr. D. Adam Stephen. HoD Textile Technology - Mr. Ch. Govardhana Rao. Institute of Law - Prof. (Dr.) Chitrapu Kamaraju. NOTE: Department heads can change; the two pages on the website are not fully consistent for ECE, Mechanical and Biomedical, so verify before relying on a single name.
+
+-----
+CATEGORY: Departments
+TOPIC: Schools and Departments at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan University is organized into seven schools. School of Core Engineering: Mechanical Engineering, Chemical Engineering, Civil Engineering, Textile Technology. School of Electrical, Electronics and Communication Engineering: Electronics and Communication Engineering (ECE), Biomedical Engineering, Electrical and Electronics Engineering (EEE). School of Computing and Informatics: Computer Science and Engineering (CSE), Advanced Computer Science and Engineering (ACSE), Information Technology (IT), Computer Applications (CA). School of Biotechnology and Pharmaceutical Sciences: Biotechnology, Pharmaceutical Sciences, Bioinformatics. School of Law and Management: Management Studies (MBA/BBA) and Institute of Law. School of Agriculture and Food Technology: Agricultural Engineering, Vignan Institute of Agriculture and Technology, Food Technology. School of Applied Sciences and Humanities: Physics, Chemistry, Mathematics and Statistics, English and Indian and Foreign Languages, Social Sciences and Humanities. Other units: Diploma (Polytechnic Education) and the Department of Education (ITEP).
+
+-----
+CATEGORY: Courses
+TOPIC: Programs Offered at Vignan University - Overview
+SOURCE: https://vignan.ac.in/newvignan/admissions.php
+Vignan University offers Diploma, Undergraduate (UG), Postgraduate (PG) and Ph.D. programs (60+ programs in total). Undergraduate: B.Tech (4 years), B.Pharm (4 years), BCA / BCA (Hons) (3/4 years), B.Sc. (Hons.) Agriculture (4 years), BA LL.B (Hons) (5 years), BBA (3/4 years), BBA LL.B (Hons) (5 years), ITEP - Integrated Teacher Education Programme (4 years), B.Sc. / B.Sc. (Hons) (3/4 years), and B.Tech Lateral Entry (3 years). Postgraduate: MCA (2 years), M.Sc (2 years), Pharm.D. - Doctor of Pharmacy (6 years), M.A. English (2 years), MBA Business Management (2 years), M.Tech (2 years), M.Pharm in Pharmaceutics (2 years). Diploma (Polytechnic): 3 years. Ph.D.: 3 years.
+
+-----
+CATEGORY: Courses
+TOPIC: B.Tech Branches and Specializations at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/subprogram.php?subprogram=btech&type=ug
+B.Tech programs at Vignan University (all 4 years): B.Tech in Computer Science and Engineering (CSE); B.Tech in CSE (Artificial Intelligence and Machine Learning) - AI and ML; B.Tech in CSE (Cyber Security); B.Tech in Computer Science and Business System (CSBS); B.Tech in CSE (Data Science); B.Tech in CSE (IoT); B.Tech in Information Technology (IT); B.Tech in Electronics and Communication Engineering (ECE); B.Tech in Electronics Engineering (VLSI Design and Technology); B.Tech in Electrical and Electronics Engineering (EEE); B.Tech in Mechanical Engineering; B.Tech in Robotics and Automation; B.Tech in Civil Engineering; B.Tech in Chemical Engineering; B.Tech in Textile Technology; B.Tech in Technical Textiles; B.Tech in Biotechnology; B.Tech in Bioinformatics; B.Tech in Biomedical Engineering; B.Tech in Agricultural Engineering; B.Tech in Food Technology. Program structure pages are available per branch on the department websites.
+
+-----
+CATEGORY: Courses
+TOPIC: ABET and NBA Accredited B.Tech Programs
+SOURCE: https://vignan.ac.in/newvignan/index.php
+ABET (Accreditation Board for Engineering and Technology, USA) accreditation at Vignan University covers five programs: CSE, EEE, ECE, Mechanical Engineering and Biotechnology. This places Vignan among about 12 institutions in India with this distinction. NBA (National Board of Accreditation) tier-1 accreditation covers the same key programmes (CSE, ECE, EEE, Mechanical Engineering and Biotechnology). The website lists NBA documents for 2020-23, 2023-26 and 2026-28. Graduates of ABET-accredited programs benefit from global recognition of their degrees.
+
+-----
+CATEGORY: Courses
+TOPIC: Curriculum, Major-Minor System and NEP 2020
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan University's curriculum blends UGC guidelines and NEP 2020 policies, with over 1,500 optimized subjects under continuous revision to match industry needs. The undergraduate program has a dual degree structure with a major and a minor stream. The major covers engineering disciplines, while minors include Computers, Management, Humanities, Robotics and more. The curriculum stresses English language proficiency, physical education and extracurricular activities, plus team-building, life skills and ethics-driven activities. Regulations used in B.Tech include R22/C22, R22/C24 and R25-C25 course structures (shown on the CSE program structure page).
+
+-----
+CATEGORY: Courses
+TOPIC: Teaching-Learning Method at Vignan
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Teaching and learning at Vignan University includes 50% lab components. Features: project-based learning with industry-relevant projects; an interdisciplinary curriculum integrating AI, data science, cybersecurity and emerging technologies; Outcome-Based Education (OBE); continuous curriculum upgradation; global competency through internships, certifications and international collaborations; and innovation and leadership development. Faculty are described as highly qualified, approachable and available 24/7, in a punishment-free supportive environment with experiential learning.
+
+-----
+CATEGORY: Courses
+TOPIC: Computer Science and Engineering (CSE) Program Outcomes (PEOs, PSOs)
+SOURCE: https://vignan.ac.in/newvignan/departments/programstructure.php?deptid=sch3_dept1&school=sch3&deptnm=CSE&type=ug&course=prog_ugcse
+B.Tech Computer Science and Engineering at Vignan University has three Programme Educational Objectives (PEOs): PEO1 - work productively as computer software engineers, including in leadership roles on diverse teams; PEO2 - excel in professional careers despite technological change and show research aptitude by pursuing higher education; PEO3 - recognize and address societal needs and practice with high regard for legal and ethical responsibilities. Programme Specific Outcomes: PSO1 - application development skills: design and development of web applications using technologies such as HTML, JSP, PHP, ASP and ASP.NET; PSO2 - enrich research skills: offer solutions with impact on geo-socio-economic and environmental scenarios using Machine Learning, Artificial Intelligence and IoT. The program has 11 Programme Outcomes (PO1 to PO11) based on standard engineering graduate attributes and Student Outcomes (SOs) for both CAC (6 SOs) and EAC (7 SOs) ABET criteria.
+
+-----
+CATEGORY: Admissions
+TOPIC: How to Get Admission at Vignan University - V-SAT and Process
+SOURCE: https://vignan.ac.in/newvignan/admissions.php
+Admissions at Vignan University for 2026 are open (apply at https://admissions.vignan.ac.in or https://vignan.ac.in/vsat2026.php). V-SAT stands for Vignan's Scholastic Aptitude Test, the entrance exam for undergraduate programs. Students are admitted based on their performance in the V-SAT written (online) exam, AP/TS EAMCET, JEE Main / JEE Advanced, and Intermediate (+2) scores. The V-SAT exam pattern mirrors JEE Main and EAMCET, and sample papers are available for download on the Vignan website. Admission to B.Tech, B.Pharmacy, B.Sc (Hons) Agriculture and Pharm.D. programmes is through V-SAT, an online test conducted by Vignan on an all-India basis. Every student should appear in V-SAT to get admission, and scholarship on tuition fee depends on V-SAT results. Brochure, Fee Leaflet and How to Reach documents are linked on the admissions page. V-SAT results page: https://vignan.ac.in/vsatresult.
+
+-----
+CATEGORY: Admissions
+TOPIC: Eligibility for UG Programs (B.Tech, B.Pharm, B.Sc Agriculture, Pharm.D) at Vignan
+SOURCE: https://vignan.ac.in/newvignan/admissions.php
+Eligibility for undergraduate programs at Vignan University: candidates born on or after 1 July 2005 with a pass in Intermediate (10+2) or equivalent with a minimum of 60% aggregate marks are eligible to appear for the admission test (V-SAT). Candidates qualified in AP or TS EAMCET, JEE (Main) or JEE (Advanced) with a minimum of 60% aggregate marks in +2 / Intermediate are also eligible for admission. Admission to B.Tech, B.Pharmacy, B.Sc (Hons) Agriculture and Pharm.D is through V-SAT.
+
+-----
+CATEGORY: Admissions
+TOPIC: Eligibility for PG Programs (M.Tech, MBA, MCA, MA English, M.Sc Chemistry)
+SOURCE: https://vignan.ac.in/newvignan/admissions.php
+Eligibility for postgraduate programs at Vignan University. M.Tech: qualified in GATE / PGECET / VUGATE with 50% aggregate marks in the qualifying examination; the page also lists GATE-qualified or above 80% in B.Tech, or above 60% in B.Tech and qualified in VUGATE. MBA: 55% in any bachelor's degree and qualified in ICET, or MAT score above 500, or minimum 70 percentile in CAT, or 60% in B.Tech; a written test (same syllabus as I-CET), group discussion and personal interview apply to bachelor's degree holders who have not appeared in an entrance test. MCA: ICET rank below 5000 with above 60% in the qualifying exam, or above 80% in the qualifying exam. M.A. English: 60% aggregate (above 6.5 CGPA) in any bachelor's degree and 60% in English, plus written test and interview by the university. M.Sc. Chemistry: 60% aggregate (above 6.5 CGPA) in a B.Sc degree with Chemistry as one of the subjects, plus written test and interview. Candidates awaiting final results of the qualifying exam can also apply.
+
+-----
+CATEGORY: Admissions
+TOPIC: Eligibility for Ph.D. at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/admissions.php
+Ph.D. eligibility at Vignan University: candidates with a PG qualification in the respective discipline of Engineering / Technology / Sciences / Humanities / Management; or candidates with a UG qualification in Engineering / Technology in the respective discipline with minimum 60% or equivalent CGPA. Candidates pursuing PG in Engineering / Technology at VFSTR or other reputed institutes, who have completed all courses of the first 2 semesters with minimum 60% or equivalent CGPA, may be given provisional admission with an allocated faculty mentor; the candidate must hold a Master's degree in Engineering / Technology with minimum 60% or equivalent CGPA before being formally admitted, and must present a detailed literature review to the Doctoral Committee within one year of provisional admission.
+
+-----
+CATEGORY: Admissions
+TOPIC: Important Dates for Admissions
+SOURCE: https://vignan.ac.in/newvignan/admissions.php
+The admissions page shows these dates: issue of applications - March 31; V-SAT exam dates - January to March 31 window (another popup on the same page mentions V-SAT exam dates between January and April 15, 2026, and issue of applications from Oct 15, 2024). NOTE: the dates on this page appear partly outdated or inconsistent; for the exact current schedule students should check https://admissions.vignan.ac.in or call 0863-2344700 / 701.
+
+-----
+CATEGORY: Admissions
+TOPIC: Scholarships at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/admissions.php
+Vignan University offers scholarships of up to 75% on tuition fee, with about Rs. 16 crore worth of scholarships. Scholarship seats: 25% of the total seats in each programme are reserved for scholarships. Of these, 5% seats get a 75% scholarship, 10% seats get a 50% scholarship and 10% seats get a 25% scholarship. Example: out of 60 seats, 3 seats get 75%, 6 seats get 50% and 6 seats get 25% scholarship. Scholarship seats are allotted in all programmes on merit, availability of seats and a first-come, first-served basis, with preference to candidates who qualify in V-SAT 2026. The scholarship is applicable for four years of study, subject to maintaining a minimum 7.0 CGPA in the preceding year(s) without any backlogs. JEE (Mains/Advanced) ranks are considered as All India marks/ranks in respective categories. Vignan also offers merit-based awards, need-based grants and incentives for extracurricular achievements.
+
+-----
+CATEGORY: Admissions
+TOPIC: Education Loans for Students at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/admissions.php
+More than 14 banks, public and private, offer education loans for Vignan students. Eligibility requires a minimum of 60% in board exams in a single attempt. Loans can cover tuition fees, hostel charges, transportation and book purchases. UCO Bank has a branch on campus and facilitates loan services. Students can repay after graduation once employed, as per RBI regulations. Banks listed include State Bank of India, Punjab National Bank, Bank of Baroda, Bank of India, Central Bank of India, Indian Overseas Bank, UCO Bank, Bank of Maharashtra, Punjab and Sind Bank, Canara Bank, Syndicate Bank, Andhra Bank and Allahabad Bank. The admissions page also shows icons of SBI, South Indian Bank, ICICI Bank, Bank of Baroda and Canara Bank.
+
+-----
+CATEGORY: Fees
+TOPIC: Fee Refund and Cancellation Policy of Vignan University
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Fee refund norms for cancellation of admission at Vignan University follow the MHRD circular, UGC norms (UGC regulations 2016, 6.2) and university policy. Admission fee is non-refundable once the student is provisionally admitted. Tuition fee paid is refunded if the student cancels admission before the commencement of class work. Prior to closing of admissions and after commencement of class work, tuition fee is refundable with proportionate deduction of monthly fee. Once admissions are closed, the entire fee collected is forfeited.
+
+-----
+CATEGORY: Fees
+TOPIC: How to Pay Tuition Fee Online at Vignan
+SOURCE: https://vignan.ac.in/newvignan/tuitionfeepay.php
+Tuition fee for UG and PG programs at Vignan University can be paid online through the PayU payment gateway at https://vignan.ac.in/newvignan/tuitionfeepay.php (Pay Now button). UPI payments are allowed up to Rs. 5 lakh daily in a single payment.
+
+-----
+CATEGORY: Fees
+TOPIC: Course-wise Tuition Fee Structure (Where to Find It)
+SOURCE: https://vignan.ac.in/newvignan/admissions.php
+The exact programme-wise tuition fee amounts are not written as text on the Vignan website pages; they are given in a downloadable Fee Leaflet (on the admissions page) and in the 'Course Fees' section of each program structure page. For fee queries students should open https://vignan.ac.in/newvignan/admissions.php (Fee Leaflet / Fee Details), contact info@vignan.ac.in or call 0863-2344700 / 701. Scholarships of 25%, 50% and 75% on tuition fee are available on merit.
+
+-----
+CATEGORY: Hostel
+TOPIC: Hostel Fee at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Hostel fee at Vignan University: Rs. 95,000 plus Rs. 5,000 registration fee for Non A/C rooms (including GST). Rs. 1,25,000 plus Rs. 5,000 registration fee for A/C rooms (including GST). Hostel fee can be paid in two installments, semester-wise.
+Boys' non-AC: ₹1,20,000
+Boys' AC: ₹1,50,000
+Girls' non-AC: ₹1,20,000
+Girls' AC: ₹1,60,000
+Registration: ₹5,000 extra
+Bed and laundry charges extra
+-----
+CATEGORY: Hostel
+TOPIC: Hostel Facilities for Boys and Girls
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan University provides on-campus hostels for boys and girls, both AC and Non-AC rooms. The home page says the campus hostel can accommodate 1,300 boys and 1,200 girls; another section of the same page says over 1,500 beds for boys and 1,300 for girls (figures vary on the site). Each hostel facility has a dedicated management team. The hostel dispensary has a doctor and nurse for first aid and minor ailments, and a 24x7 ambulance facility is available for emergencies. Catering is supervised by Hostel Committees and the menu is primarily vegetarian. All hostel residents must follow rules set by the Warden and Resident Tutors. Dean Student Affairs and Chairperson of Hostels is Dr. M. S. S. Rukmini (dean_sa@vignan.ac.in).
+
+-----
+CATEGORY: Facilities
+TOPIC: Food, Mess and Cafeterias at Vignan
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan University has hygienic, spacious dining halls (separate boys' mess and girls' mess) that can accommodate up to 500 students at a time. Cafeterias and food courts on campus (can serve over 400 students) offer lunch, tea and snacks. A canteen and cafe are also available. The hostel menu is primarily vegetarian. International students get a special healthy food menu with vegetarian and vegan options.
+
+-----
+CATEGORY: Facilities
+TOPIC: Medical and Health Care Facilities at Vignan
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan University has a Health Care Center on campus for primary and secondary health needs, with two resident doctors and a trained nurse. Services include regular medical check-ups, vaccination, and health support in collaboration with DVC International Hospital, plus insurance services for students. The hostel dispensary has a doctor and nurse, and a 24x7 ambulance is available. The Student Counselling Centre offers personalized counselling with unlimited sessions for academic, personal and professional challenges.
+
+-----
+CATEGORY: Facilities
+TOPIC: Transport and Bus Services at Vignan
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan University runs a fleet of around 46 buses connecting the university to Guntur, Tenali, Vijayawada, Repalle, Bapatla, Chirala and Chilakaluripet, giving affordable transportation to students at regular intervals.
+
+-----
+CATEGORY: Facilities
+TOPIC: Sports Facilities and Sports Cell at Vignan
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan University has extensive outdoor sports facilities: cricket, football, volleyball (9 courts), lawn tennis (2 clay courts), basketball, and a 400-meter athletics track. Indoor sports complex: table tennis (2 boards), badminton, carroms and chess. Girls play arena: ball badminton (2), football field (1), basketball court (2), tennicoit (7), throw ball (3). The Sports and Games Cell has 9 Physical Directors, 9 special coaches and 10 assistants. The campus also has a fully equipped gym staffed by professionals, and the physical education department conducts intramurals round the year.
+
+-----
+CATEGORY: Facilities
+TOPIC: Campus Infrastructure, Classrooms and Computers
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan's campus is a beautifully landscaped 42-acre campus near Guntur with tree-lined avenues, lawns, spacious classrooms and large playgrounds. Over 70% of classrooms are air-conditioned and equipped with smart technologies. The home page states more than 6,000 computers with a 1:2 student-to-computer ratio (the internet page of the same site mentions 1,619+ computers and 20 servers). Two open-air theatres (capacity 1,500 to 2,000 students) host events such as Vignan Mahotsav, a national-level youth festival. Seminar and gallery halls are in the Visweswaraiah and Aryabhatta blocks. The library offers an 1 crore+ collection including books, volumes and e-journals.
+
+-----
+CATEGORY: Facilities
+TOPIC: Internet and Wi-Fi at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan's campus has a 1 Gbps dedicated internet link, a 1 Gbps fibre optic backbone, 1 Gbps connectivity to individual systems on the intranet, and 24-hour Wi-Fi across the campus. Three internet centers in academic blocks and the library give extra access. Students get access to online journals such as IEEE, ASME, ASCE, Nature and Springer, and to e-learning like NPTEL via National Knowledge Network (NKN) connectivity. Students and faculty get customized email. Parents and students can view attendance and performance on the student information portal (https://erp.vignan.ac.in/student/).
+
+-----
+CATEGORY: Facilities
+TOPIC: Banking and ATM on Campus
+SOURCE: https://vignan.ac.in/newvignan/index.php
+An ATM is available on the Vignan University campus 24/7 for students, faculty and staff. UCO Bank has a branch on campus and facilitates education loan services.
+
+-----
+CATEGORY: Student Life
+TOPIC: Student Activities Council (SAC) at Vignan
+SOURCE: https://vignan.ac.in/newvignan/index.php
+The Student Activities Council (SAC) of Vignan University has 80 members, elected annually through a democratic process involving faculty and student representatives from all departments. It has a President, Vice Presidents, General Secretaries, Member Secretaries and a Treasurer, supported by committees. SAC plans co-curricular and extracurricular events and competitions, including Vignan Mahotsav (national level youth festival). Departments include logistics, stage management, technical control, media and public relations, literary, cultural and fine arts. SAC oversees the optional clubs grouped into cultural, literary, fine arts and innovators groups.
+
+-----
+CATEGORY: Student Life
+TOPIC: Clubs at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan University has optional student clubs under the Student Activities Council. The website gives different counts in different sections: 13 optional clubs in four groups (cultural, literary, fine arts and innovators), 20+ optional clubs with 12+ recreational and performing arts, and 40+ optional clubs. Clubs let students meet enthusiasts and experts, and an activity calendar of training activities is maintained by SAC.
+
+-----
+CATEGORY: Student Life
+TOPIC: NCC at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/index.php
+The National Cadet Corps (NCC) at Vignan builds character, camaraderie and leadership among students. VFSTR NCC 138-B Sub Unit (Senior Division and Senior Wing) under 25 (Andhra) Battalion NCC, Guntur, started in 2009; contact Lt. Siva Koteswararao Chinnam, Associate NCC Officer, vfstrncc@gmail.com. VFSTR NCC 65-G Sub Unit (Senior Wing) under 10 (Andhra) Girls Battalion NCC, Guntur, started in 2011; contact Lt. Keerthi Priya Yadala, Associate NCC Officer, keerthi.kavi111@gmail.com. NCC page: https://vignan.ac.in/newvignan/ncc.php.
+
+-----
+CATEGORY: Student Life
+TOPIC: UEAC / NSS (University Extension Activity Council)
+SOURCE: https://vignan.ac.in/newvignan/index.php
+The University Extension Activity Council (UEAC) unit of Vignan was established in 2009 as a continuation of the erstwhile Vignan Engineering College NSS unit, to motivate community-oriented service and social responsibility among students. Activities include blood donation camps, tree plantation, special camps, old age home and orphan home visits, fundraising for armed forces and flood-affected people, AIDS Day, Voters Day, Water Day, rallies and health camps in adopted schools. Achievement: the UEAC unit received a Silver Medal from the Indian Red Cross Society, announced by the Governor of Andhra Pradesh in 2016.
+
+-----
+CATEGORY: Student Support
+TOPIC: Student Support Services at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan University offers holistic student support: professional counselling and mental health workshops; financial aid, fee waivers and scholarships; opportunities to attend national and international conferences; patent filing assistance with mentorship and technical and financial backing; civil services (UPSC) training; E-Cell entrepreneurship support with incubation centers and seed funding; Campus Recruitment Training (CRT) and placement support; higher education guidance for the 10-15% of students who go for advanced studies; and industry collaborations and internships.
+
+-----
+CATEGORY: Student Support
+TOPIC: B.Tech + Civil Services Programme at Vignan
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan offers a unique B.Tech + Civil Services Programme starting from the first year, letting students prepare for the UPSC Civil Services Examination while studying engineering. On successful completion, students receive a minor degree in humanities. Notable alumnus: Mr. A. Sridhar Babu, who secured the 5th rank in UPSC 2007.
+
+-----
+CATEGORY: Student Support
+TOPIC: Entrepreneurship, E-Cell and Incubation at Vignan
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan's Entrepreneurship Cell (E-Cell) gives mentorship, incubation facilities and seed funding through talks, workshops and seminars on business plans, market analysis and scaling startups. Vignan partners with the Ministry of MSME, Government of India. Incubation Centers let students turn ideas into products with faculty mentors. Annual events are E-Fest and Idea Carnival, and the Business Skill Development Programme (BSDP) is run with MSME. Related: Vignan TBI (https://vignan.ac.in/vignantbi/). Vignan is also part of the ARIIA innovation ecosystem.
+
+-----
+CATEGORY: Student Support
+TOPIC: Counselling and Emotional Support at Vignan
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan University's Student Counselling Centre offers personalized counselling with unlimited sessions to address academic, personal and professional challenges. Support also includes mental health awareness workshops, a student mentor system, yoga, meditation and mindfulness sessions, and observation-based counselling to build psychological strength and emotional resilience.
+
+-----
+CATEGORY: Placements
+TOPIC: Placements at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/index.php
+The placement rate at Vignan University is shown as 85% on the website (over the last decade an 80-85% placement rate is claimed), while about 15% of students go for higher education. Examples of outcomes highlighted by the university: a student placed at Rs. 44 LPA; a student with 60% in 12th now working at TCS (Rs. 4 LPA); students with no EAMCET rank placed at Infosys at Rs. 9.5 LPA. The university says it generates over 2,000 direct and 10,000 indirect jobs in the region. Training and Placement (T&P) is headed by Dean T&P Mr. D. Vijay Krishna (ext 1137, dean_tnp@vignan.ac.in).
+
+-----
+CATEGORY: Placements
+TOPIC: Recruiting Companies at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Companies shown on the Vignan placements section include Accenture, TCS, Efftronics, ITC, Vishwa Samudra, Veda IIT, Federal Bank, Darwinbox, HCL, IBM, Amazon, Cognizant and Deloitte. The Training and Placement Cell has a close rapport with industry and helps students get jobs in top product- and service-based companies.
+
+-----
+CATEGORY: Placements
+TOPIC: Campus Recruitment Training (CRT) and Soft Skills Training
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan's Campus Recruitment Training (CRT) is a 200-hour program covering quantitative ability, verbal reasoning, soft skills and mock interviews by in-house and external experts. A soft skills crash course of 20-25 hours per semester is designed for B.Tech 2nd year students: oral communication, leadership via mini-projects, group discussions, resume building, mock interviews, SWOC analysis and time management. Students completing it get an appreciation certificate and individual feedback. Skills covered include critical thinking, collaboration, adaptability, initiative, communication and curiosity.
+
+-----
+CATEGORY: Placements
+TOPIC: Industry Collaborations, MoUs and Internships
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan has MoUs with industries for curriculum development, collaborative research and student internships. Partners mentioned include ZOHO, Hetero Biopharma, VEDA IIT and Korea Tech. Internship credits are mandatory and integrated into the curriculum. The AICTE internship portal is https://internship.aicte-india.org/. Industry Relations page: https://vignan.ac.in/newvignan/industryrelations.php. Academic collaborations: https://vignan.ac.in/newvignan/academiccollaborations.php. Director Industry Relations: Dr. Prasad Panda (director_ir@vignan.ac.in).
+
+-----
+CATEGORY: Student Life
+TOPIC: English and Language Training Programs (TEC and EPCS)
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Since most Vignan students are from rural areas, the university runs three-phase language training from first to third year. Technical English Communication (TEC) builds vocabulary, reading and listening comprehension and writing basics. English Proficiency and Communication Skills (EPCS) improves reading, writing, listening and speaking, and prepares students for the Cambridge Preliminary English Test (PET), which corresponds to CEFR B1 (intermediate) level.
+
+-----
+CATEGORY: International
+TOPIC: International Students at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan welcomes international students with visa assistance, a special healthy food menu (vegetarian and vegan options), orientation programs and English language courses. There is a dedicated International Student Office for visa, admission and academic guidance, peer and faculty mentorship, on-campus accommodation, celebrations of global festivals, placement assistance with global focus, healthcare partnerships, counselling and intercultural communication workshops. Dean International Students: Dr. Sharda Allamneni (dean_iso@vignan.ac.in). Apply at https://internationaladmission.vignan.ac.in/. Vignan is part of the Study in India (SII) programme of the Ministry of Education.
+
+-----
+CATEGORY: Accreditation
+TOPIC: Accreditations and Recognitions of Vignan University
+SOURCE: https://vignan.ac.in/newvignan/admissions.php
+Vignan University holds: NAAC 'A+' grade (the admissions page notes NAAC validity up to 2026); NBA tier-1 accreditation for CSE, ECE, EEE, Mechanical Engineering and Biotechnology; ABET accreditation for CSE, EEE, ECE, Mechanical Engineering and Biotechnology; 12(B) status under UGC; AICTE approval; DSIR recognition; a DIAMOND rating in QS I-GAUGE with a score of 90%; and full accreditation from the International Accreditation Organization (IAO). The university is also recognized by the Pharmacy Council of India (PCI) and participates in ARIIA (Atal Ranking of Institutions on Innovation Achievements). Accreditation pages: https://vignan.ac.in/newvignan/naac.php and https://vignan.ac.in/newvignan/iqac.php.
+
+-----
+CATEGORY: Accreditation
+TOPIC: NIRF Ranking of Vignan University
+SOURCE: https://vignan.ac.in/newvignan/admissions.php
+Vignan University is ranked in NIRF (National Institutional Ranking Framework). The admissions page says that in 2024 it ranked 72nd in NIRF's university rankings; the home page shows a NIRF rank of 70. NIRF documents for 2016 to 2026 (University, Engineering, Management, Innovation and SDG data) are available on the Vignan website under the NIRF section.
+
+-----
+CATEGORY: Accreditation
+TOPIC: THE World University Rankings 2026 - Vignan
+SOURCE: https://vignan.ac.in/newvignan/index.php
+News dated 27 October 2026: Vignan's Foundation for Science, Technology and Research is featured in the Times Higher Education (THE) World University Rankings 2026 with a global rank band of 1501+. Scores: Overall 10.3-27.2, Teaching 23.0, Research Environment 9.1, Research Quality 35.1, Industry 19.6, International Outlook 25.8. The edition covers 2,191 institutions across 115 countries and territories.
+
+-----
+CATEGORY: Accreditation
+TOPIC: DSIR Recognition of Vignan University
+SOURCE: https://vignan.ac.in/newvignan/index.php
+The Department of Scientific and Industrial Research (DSIR), under the Ministry of Science and Technology, accorded recognition to Vignan's Foundation of Science and Research (Deemed to be University), Guntur, from 30 August 2018 to 31 March 2021, as stated on the website (the site also lists DSIR certification among its recognitions).
+
+-----
+CATEGORY: Research
+TOPIC: Research at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan reports 6,210+ research papers published, Rs. 42 crore in research funding, and 216 patents granted or published. The university has 2 Centres of Excellence (CoEs) and 18 advanced research centers, plus labs for innovation, incubation and entrepreneurs. Research areas highlighted include Communication and Signal Processing (5G/6G, RIS, spectrum sensing, optical communications) and RF and Microwave (microstrip patch, millimeter wave and fractal antennas). Research pages: https://vignan.ac.in/newvignan/uniresearch.php, sanctioned projects https://vignan.ac.in/newvignan/funded_projects.php, Scopus journals list https://vignan.ac.in/newvignan/scopus_title_list.php. Dean R&D: Prof. D. Venkatesulu (dean_res@vignan.ac.in).
+
+-----
+CATEGORY: People
+TOPIC: Faculty at Vignan University
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Vignan University has 835+ faculty members. The home page academic excellence section states 40% faculty from IIT, IISc, NIT. Faculty profiles are at https://vignan.ac.in/newvignan/people.php and https://vignan.ac.in/facultyprofiles/index.php. Faculty are described as approachable and available 24/7 to support students.
+
+-----
+CATEGORY: Governance
+TOPIC: Executive Council, Academic Council and Finance Committee
+SOURCE: https://vignan.ac.in/newvignan/aboutus.php
+Apex bodies of Vignan University: Executive Council, Academic Council and Finance Committee. Institutional committees include the Parents Teachers Association, Admissions Advisory Committee and Evaluation Standards Committee. The Academic Council includes Deans, HoDs, professors, associate and assistant professors, and educationists such as Dr. Shanthi Swaroop (MathWorks), Er. D. Rama Krishna (Efftronics), Prof. P. Sreenivasa Kumar (IIT Madras) and Prof. R. Balasubramanian (IIT Roorkee), with the Registrar as ex-officio secretary. The Finance Officer is Mr. N. S. N. Murthy. Minutes of Academic Council meetings (latest listed: 46th meeting on 30.07.2026) and Executive Council meetings are published on the About page.
+
+-----
+CATEGORY: Governance
+TOPIC: VFSTR Trust Members
+SOURCE: https://vignan.ac.in/newvignan/aboutus.php
+VFSTR Trust members: Dr. L. Rathaiah (President), Sri L. Srikrishna Devarayalu (Vice-President), Sri M. Chalapathi Rao (Secretary), Smt. B. Rani Rudrama Devi (Joint-Secretary), Sri V. Rama Mohan Rao (Treasurer), and members Smt. L. Nirmala, Dr. L. Papa Rao, Smt. Indira Priyadarsini, Sri B. Shravan, Sri Lavu Nageswara Rao, Sri Paturi Koteswara Rao and Sri P. Rama Yogeswara Rao.
+
+-----
+CATEGORY: Governance
+TOPIC: National Academic Depository (NAD) at Vignan
+SOURCE: https://vignan.ac.in/newvignan/aboutus.php
+Vignan University became a participant in the National Academic Depository (NAD) service on 6 April 2018 by signing a Service Level Agreement. Degrees awarded by VFSTR from the academic year 2009-10 onwards are uploaded to the NAD portal in the NAD certificate template, digitally signed, so degrees, mark sheets and certificates can be accessed online.
+
+-----
+CATEGORY: Governance
+TOPIC: Annual Reports and Financial Statements
+SOURCE: https://vignan.ac.in/newvignan/aboutus.php
+Vignan University publishes annual reports (2024-25, 2019-20, 2018-19, 2017-18, 2016-17, 2015-16) and financial statements for 2015-16 to 2023-24 on the About Us page. The UGC Mandatory Disclosure document and RTI declaration are also available on the website.
+
+-----
+CATEGORY: Campus
+TOPIC: Vignan Hyderabad Off-Campus
+SOURCE: https://vignan.ac.in/newvignan/aboutus.php
+Vignan has an off-campus in Hyderabad (website: https://hyd.vignan.ac.in), where academic programmes are offered in a city setting. The main Guntur campus website has a 'Switch Campus' option between Guntur and Hyderabad. The Hyderabad campus announced an AICTE-VAANI National Conference on clean energy technologies, 10-12 September 2026.
+
+-----
+CATEGORY: Student Services
+TOPIC: Important Student Links and Portals
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Important Vignan links: Student portal (ERP) https://erp.vignan.ac.in/student/; Pay tuition fee https://vignan.ac.in/newvignan/tuitionfeepay.php; Examinations https://vignan.ac.in/newvignan/exam_home.php; Academic calendar https://vignan.ac.in/newvignan/calender.php; Policies and handbooks https://vignan.ac.in/newvignan/policies.php; Regulations https://vignan.ac.in/newvignan/Regulations.php; Notifications https://vignan.ac.in/newvignan/notifications.php; Alumni https://vignan.ac.in/alumni/; Vignan Online (distance learning) https://vignanonline.com/; Outlook webmail via Microsoft; Grievance redressal https://vignan.ac.in/newvignan/grievance.php; Anti-ragging https://vignan.ac.in/newvignan/anti-ragging.php; UGC e-Samadhan portal https://samadhaan.ugc.ac.in/; New student page https://vignan.ac.in/newvignan/newstudent.php; Parents page https://vignan.ac.in/newvignan/newparents.php; Equal opportunity cell https://vignan.ac.in/newvignan/wedc.php; Facilities for differently-abled https://vignan.ac.in/newvignan/faci-diff-abled.php.
+
+-----
+CATEGORY: Student Services
+TOPIC: Distance and Online Education at Vignan
+SOURCE: https://vignan.ac.in/newvignan/admissions.php
+Distance learning is available at the graduate level through Vignan Online (https://vignanonline.com/), run by the Center for Distance and Online Education (CDOE). Director CDOE: Dr. N. Veeranjaneyulu (director_cdoe@vignan.ac.in).
+
+-----
+CATEGORY: News
+TOPIC: Recent News and Student Achievements (October 2026)
+SOURCE: https://vignan.ac.in/newvignan/news.php
+Recent news at Vignan University: 27 Oct 2026 - Vignan featured in THE World University Rankings 2026 (rank band 1501+). 22 Oct 2026 - CSE Hockey Team won the IIT Hyderabad Abhayanth Hockey Tournament 2026 (1st prize). 22 Oct 2026 - CSE Team Tissot won 2nd prize at IBM Qiskit Fall Fest 2026 (held 9-10 Oct 2026 at Vignan's Nirula Institute of Technology and Science for Women, Guntur) with the project 'Quantum Multimodal Crop Disease Early Warning'. 22 Oct 2026 - CSE students won 1st place in ZeroCode and 3rd in Meshmerize at IIT Bombay Techfest Zonals 2026 (hosted at JNTUH); participants and the robotics team qualified for the national round at IIT Bombay. 12 Oct 2026 - Department of Management Studies students won prizes worth Rs. 8,000 at the Manmeet Management Fest at RVR and JC College of Engineering. 12 Oct 2026 - Diploma students took part in the Swatch Vignan NSS cleanliness activity.
+
+-----
+CATEGORY: Events
+TOPIC: Recent Events and Workshops at Vignan (October 2026)
+SOURCE: https://vignan.ac.in/newvignan/events.php
+Recent events at Vignan: 12 Oct - AI Frontiers: Prompt Engineering and Emerging Technologies (Dept. of Computer Applications workshop); 12 Oct - Beyond Prompts: Exploring Generative AI and Agentic AI (Dept. of CA workshop); 8 Oct - Building with AI: From Prompts to Production (Dept. of ACSE); 7 Oct - Guest lecture on Child Safety in the Digital Age: POCSO, Cybercrime and Online Risks (Dept. of Law). Annual events include Vignan Mahotsav (national level youth festival), Engineers Day, Alumni Meet, Convocation, Constitution Day, National Science Day, Mathematics Day and International Students Festival. Full list: https://vignan.ac.in/newvignan/events.php.
+
+-----
+CATEGORY: Notifications
+TOPIC: Recent Notifications (October 2026)
+SOURCE: https://vignan.ac.in/newvignan/notifications.php
+Recent notifications on the Vignan website: Bio4SD-NEXUS 2026, National Conference on Biotechnology for Sustainable Development (posted 29 Oct 2026); a five-day national level workshop and hackathon on AI for Biomedical Data, AI4BIOMED26 (posted 27 Oct 2026); examination notifications on 13 Oct 2026 for B.Tech R10 IV Year 0 Sem supplementary (Sept 2026) retotalling and revaluation, B.Tech R16 I Year 0 Sem supplementary (Sept 2026) retotalling, and Diploma R21 3rd Year 1 Sem supplementary (Sept 2026) retotalling. Careers and job notifications: https://vignan.ac.in/newvignan/notifications.php#Career.
+
+-----
+CATEGORY: FAQ
+TOPIC: Q&A - What is Vignan University and where is it?
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Q: Where is Vignan University located?
+A: Vignan's Foundation for Science, Technology and Research (Deemed to be University) is at Vadlamudi, Guntur - 522213, Andhra Pradesh.
+Q: What is the full form of VFSTR?
+A: VFSTR stands for Vignan's Foundation for Science, Technology and Research.
+Q: Is Vignan University approved by UGC and AICTE?
+A: Yes. Vignan is a Deemed to be University recognized by UGC (12(B) status), approved by AICTE and recognized by the Pharmacy Council of India.
+
+-----
+CATEGORY: FAQ
+TOPIC: Q&A - Admission and Entrance Exam
+SOURCE: https://vignan.ac.in/newvignan/admissions.php
+Q: What is the entrance exam for B.Tech at Vignan?
+A: V-SAT (Vignan's Scholastic Aptitude Test). Admission is also possible through AP/TS EAMCET, JEE Main or JEE Advanced scores with minimum 60% in Intermediate.
+Q: What is the minimum percentage required for B.Tech admission at Vignan?
+A: Minimum 60% aggregate in Intermediate (10+2) or equivalent, with the candidate born on or after 1 July 2005.
+Q: How can I apply to Vignan University?
+A: Apply online at https://admissions.vignan.ac.in or https://vignan.ac.in/vsat2026.php.
+Q: Does Vignan give scholarships?
+A: Yes, 25%, 50% and 75% tuition fee scholarships on merit, applicable for four years subject to a minimum 7.0 CGPA without backlogs.
+
+-----
+CATEGORY: FAQ
+TOPIC: Q&A - Hostel, Fees and Placement Quick Answers
+SOURCE: https://vignan.ac.in/newvignan/index.php
+Q: What is the hostel fee at Vignan University?
+A: Rs. 95,000 plus Rs. 5,000 registration for Non A/C rooms and Rs. 1,25,000 plus Rs. 5,000 registration for A/C rooms (including GST), payable in two semester-wise installments.
+Q: What is the placement percentage at Vignan?
+A: About 85% as shown on the website (80-85% over the last decade).
+Q: Which companies visit Vignan for placements?
+A: TCS, Accenture, Cognizant, IBM, Amazon, HCL, Deloitte, Federal Bank, Darwinbox, ITC, Efftronics, Veda IIT and Vishwa Samudra, among others.
+Q: Is the bus facility available?
+A: Yes, about 46 buses run from Guntur, Tenali, Vijayawada, Repalle, Bapatla, Chirala and Chilakaluripet.
+Q: Does Vignan have a gym and sports facilities?
+A: Yes, including cricket, football, volleyball, tennis, basketball, a 400 m track, indoor games and a gym.
+
+-----
+CATEGORY: Info Gaps
+TOPIC: Information Not Available in This Dataset
+SOURCE: https://vignan.ac.in/newvignan/
+This dataset does not contain: programme-wise tuition fee amounts (available in the Fee Leaflet PDF and Course Fees tabs), detailed syllabus and subject lists, the academic calendar dates, placement statistics by year, highest and average package figures, individual faculty profiles, and exam timetables. If a question needs this information, the assistant should say it is not available and direct the user to https://vignan.ac.in/newvignan/, email info@vignan.ac.in, or call 0863-2344700 / 701.

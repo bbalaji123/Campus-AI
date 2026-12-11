@@ -23,7 +23,7 @@ interface EscalationItem {
 }
 
 const StudentQuestions: React.FC = () => {
-  const apiBaseUrl = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5001/api'
+  const apiBaseUrl = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api'
   const [items, setItems] = useState<EscalationItem[]>([])
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')

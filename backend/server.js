@@ -26,19 +26,58 @@ const requireEnv = (name, fallback = null) => {
 };
 
 // Import Routes for Data Storage
-const { router: authRouter, authenticateToken } = require('./routes/auth');
+const { router: authRouter } = require('./routes/auth');
 const chatRouter = require('./routes/chat');
 const adminRouter = require('./routes/admin');
-const admissionsRouter = require('./routes/admissions');
-const academicRouter = require('./routes/academic');
-const financialRouter = require('./routes/financial');
-const campusRouter = require('./routes/campus');
-const mentalHealthRouter = require('./routes/mentalHealth');
-const careerRouter = require('./routes/career');
 const { User } = require('./models/User');
 
 // Initialize Express App
 const app = express();
+
+const parseCsvEnv = (name, fallback = '') => {
+  const value = process.env[name] ?? fallback;
+  return String(value)
+    .split(',')
+    .map((item) => item.trim())
+    .filter(Boolean);
+};
+
+const createCorsOptions = () => {
+  const configuredOrigins = parseCsvEnv('CORS_ORIGINS');
+  const baseOrigins = [
+    process.env.FRONTEND_URL,
+    'http://localhost:3000',
+    'http://127.0.0.1:3000',
+    'http://localhost:3001',
+    'http://127.0.0.1:3001',
+    'http://localhost:5173',
+    'http://127.0.0.1:5173'
+  ].filter(Boolean);
+  const allowedOrigins = [...new Set([...baseOrigins, ...configuredOrigins])];
+  const corsOriginRegex = process.env.CORS_ORIGIN_REGEX;
+  const allowedOriginRegex = corsOriginRegex ? new RegExp(corsOriginRegex) : null;
+
+  return {
+    origin(origin, callback) {
+      if (!origin) {
+        callback(null, true);
+        return;
+      }
+
+      const normalizedOrigin = origin.replace(/\/$/, '');
+      const exactMatch = allowedOrigins.some((allowedOrigin) => allowedOrigin.replace(/\/$/, '') === normalizedOrigin);
+      const regexMatch = allowedOriginRegex ? allowedOriginRegex.test(normalizedOrigin) : false;
+
+      if (exactMatch || regexMatch) {
+        callback(null, true);
+        return;
+      }
+
+      callback(new Error(`CORS blocked for origin: ${origin}`));
+    },
+    credentials: true
+  };
+};
 
 // ========================================
 // 🎯 SECURITY MIDDLEWARE
@@ -50,20 +89,9 @@ app.use(helmet());
 
 // CORS: Cross-Origin Resource Sharing
 // Allows frontend (React app) to communicate with backend
-const allowedOrigins = [
-  requireEnv('FRONTEND_URL'),
-  'http://localhost:3000',
-  'http://127.0.0.1:3000',
-  'http://localhost:3001',
-  'http://127.0.0.1:3001',
-  'http://localhost:5173',
-  'http://127.0.0.1:5173'
-].filter(Boolean);
-
-app.use(cors({
-  origin: allowedOrigins,
-  credentials: true
-}));
+const corsOptions = createCorsOptions();
+app.use(cors(corsOptions));
+app.options('*', cors(corsOptions));
 
 // Rate Limiting: Prevent API Abuse
 // Limits requests per IP to prevent spam/attacks
@@ -158,12 +186,6 @@ app.listen(PORT, () => {
 app.use('/api/auth', authRouter);
 app.use('/api/admin', adminRouter);
 app.use('/api/chat', chatRouter);
-app.use('/api/admissions', admissionsRouter);
-app.use('/api/academic', academicRouter);
-app.use('/api/financial', financialRouter);
-app.use('/api/campus', campusRouter);
-app.use('/api/mental-health', mentalHealthRouter);
-app.use('/api/career', careerRouter);
 
 app.get('/api/health', (req, res) => {
   res.status(200).json({

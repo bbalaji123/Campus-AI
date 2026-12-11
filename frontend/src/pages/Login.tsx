@@ -27,7 +27,7 @@ interface ForgotPasswordFormData {
 type LoginMode = 'student' | 'admin'
 
 const HERO_IMAGE = '/vignan-campus.png'
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5001/api'
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api'
 
 const Login: React.FC = () => {
   const navigate = useNavigate()
@@ -175,7 +175,7 @@ const Login: React.FC = () => {
         localStorage.setItem('user', JSON.stringify(data.user))
 
         // Redirect by role
-        navigate(data.user?.role === 'admin' ? '/admin' : '/')
+        navigate(data.user?.role === 'admin' ? '/admin/chatbot-questions' : '/chat')
       } else {
         setError(data.error || 'Login failed. Please check your credentials.')
       }

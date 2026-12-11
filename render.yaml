@@ -14,7 +14,9 @@ services:
       - key: JWT_SECRET
         generateValue: true
       - key: FRONTEND_URL
-        sync: false
+        value: https://advanced-chatbot-frontend.onrender.com
+      - key: CORS_ORIGINS
+        value: https://advanced-chatbot-frontend.onrender.com,http://localhost:3000,http://127.0.0.1:3000,http://localhost:5173,http://127.0.0.1:5173
       - key: ADMIN_ID
         sync: false
       - key: ADMIN_PASSWORD
@@ -34,12 +36,18 @@ services:
     envVars:
       - key: AI_LIGHTWEIGHT_MODE
         value: "1"
+      - key: LLM_PROVIDER
+        value: openai
+      - key: LLM_MODEL
+        value: gpt-6.2-sol
+      - key: OPENAI_API_KEY
+        sync: false
       - key: PYTHON_VERSION
         value: 3.10.14
       - key: RAG_CONFIDENCE_THRESHOLD
         value: 0.45
       - key: CORS_ORIGINS
-        sync: false
+        value: https://advanced-chatbot-frontend.onrender.com,http://localhost:3000,http://127.0.0.1:3000,http://localhost:5173,http://127.0.0.1:5173
 
   - type: web
     name: advanced-chatbot-frontend

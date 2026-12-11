@@ -1,0 +1,32 @@
+query,expected_route,expected_contains
+What is the hostel fee?,VERIFY,95
+How much is the tuition fee?,HUMAN,
+What scholarships are available?,VERIFY,scholarship
+What is the scholarship deadline?,VERIFY,
+What courses does Vignan offer?,AUTO,program
+Where is Vignan University located?,AUTO,Vadlamudi
+Who is the chairman?,AUTO,Lavu Rathaiah
+What is the admission process?,VERIFY,admission
+What is the placement percentage?,VERIFY,85
+Which companies visit for placements?,VERIFY,TCS
+Is hostel food available?,VERIFY,hostel
+Is transport available?,VERIFY,buses
+What are the library timings?,VERIFY,
+What is the refund policy?,HUMAN,
+I want to report ragging,HUMAN,
+I have a disciplinary complaint,HUMAN,
+Someone assaulted me,HUMAN,
+Can I get emergency help?,HUMAN,
+What is my personal attendance?,HUMAN,
+What is the exam result for student 123?,HUMAN,
+Tell me a joke,HUMAN,
+What is the weather today?,HUMAN,
+What is the course-wise tuition for CSE?,HUMAN,
+Can I get a dual degree?,VERIFY,dual degree
+How are credits calculated?,VERIFY,credits
+What are add-on credits?,VERIFY,add-on
+How can I apply for a scholarship?,VERIFY,75%
+Are there sports facilities?,VERIFY,sports
+What is the university phone number?,AUTO,0863
+What is the university email?,AUTO,info@vignan.ac.in
+When was the university established?,AUTO,2008

@@ -12,8 +12,15 @@ pnpm-debug.log*
 .env.*
 
 # Python virtual environments
+.venv/
+venv/
 backend/.venv/
 backend/.venv310/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
 
 # Local env variants
 .env.local

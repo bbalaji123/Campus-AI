@@ -27,7 +27,7 @@ interface AdminQuestionItem {
 }
 
 const AdminChatbotQuestions: React.FC = () => {
-  const apiBaseUrl = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5001/api'
+  const apiBaseUrl = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api'
   const [items, setItems] = useState<AdminQuestionItem[]>([])
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')

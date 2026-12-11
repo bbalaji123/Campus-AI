@@ -5,13 +5,17 @@ from difflib import get_close_matches
 from datetime import datetime
 from pathlib import Path
 from typing import Literal, Optional
+import time
+import uuid
 
-from fastapi import FastAPI, File, HTTPException, Query, UploadFile
+from fastapi import FastAPI, File, HTTPException, Query, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 from .model import get_embedding_model
+from . import config, llm
 from .search import FALLBACK_REPLY, SemanticSearchEngine
+from .trust_router import handle_query
 from .sentiment import get_sentiment_service
 from .speech import get_speech_service
 from .translation import get_translation_service
@@ -37,6 +41,11 @@ class ChatResponse(BaseModel):
     reply: str
     sentiment: Literal["positive", "neutral", "negative"]
     confidence: float
+    route: str = "AUTO"
+    trust: float = 0.0
+    factors: dict[str, float] = Field(default_factory=dict)
+    source: str = ""
+    ticket: Optional[str] = None
 
 
 class SuggestResponse(BaseModel):
@@ -48,7 +57,65 @@ class SpeechRequest(BaseModel):
     language: Optional[Literal["en", "hi", "te"]] = "en"
 
 
+class ResolveRequest(BaseModel):
+    answer: str = Field(..., min_length=1, max_length=4000)
+
+
 app = FastAPI(title="University AI Chatbot Service", version="1.0.0")
+
+TICKETS_PATH = BASE_DIR / "data" / "tickets.json"
+DECISIONS_LOG_PATH = BASE_DIR / "logs" / "decisions.jsonl"
+
+
+def _read_tickets() -> list[dict]:
+    if not TICKETS_PATH.exists():
+        return []
+    try:
+        return json.loads(TICKETS_PATH.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return []
+
+
+def create_ticket(query: str, draft_answer: str, decision) -> str:
+    ticket_id = uuid.uuid4().hex[:12]
+    tickets = _read_tickets()
+    tickets.append(
+        {
+            "id": ticket_id,
+            "query": query,
+            "draft_answer": draft_answer,
+            "factors": decision.factors,
+            "route": decision.route,
+            "status": "open",
+            "answer": None,
+        }
+    )
+    TICKETS_PATH.parent.mkdir(parents=True, exist_ok=True)
+    TICKETS_PATH.write_text(json.dumps(tickets, indent=2), encoding="utf-8")
+    return ticket_id
+
+
+def log_decision(query: str, corrected_query: str, decision, topic: str, latency: float) -> None:
+    DECISIONS_LOG_PATH.parent.mkdir(parents=True, exist_ok=True)
+    record = {
+        "timestamp": datetime.utcnow().isoformat() + "Z",
+        "query": query,
+        "corrected_query": corrected_query,
+        "route": decision.route,
+        "factors": decision.factors,
+        "trust": decision.trust,
+        "top_block_topic": topic,
+        "latency": round(latency, 6),
+    }
+    with DECISIONS_LOG_PATH.open("a", encoding="utf-8") as log_file:
+        log_file.write(json.dumps(record) + "\n")
+
+
+def _require_admin(request: Request) -> None:
+    expected = config.ADMIN_API_KEY
+    supplied = request.headers.get("X-API-Key", "")
+    if not expected or supplied != expected:
+        raise HTTPException(status_code=401, detail="Invalid or missing admin API key")
 
 default_origins = ",".join(
     [
@@ -291,8 +358,6 @@ class ChatEngine:
         "దరఖాస్తు",
         "ఎలా",
     }
-
-    SCHOLARSHIP_URL = "http://160.187.169.12/student/scholarshipeligibilitynext22.jsp"
 
     ABUSIVE_TERMS = {
         "abuse",
@@ -565,12 +630,26 @@ class ChatEngine:
     def __init__(self) -> None:
         lightweight_mode = os.getenv("AI_LIGHTWEIGHT_MODE", "0").lower() in {"1", "true", "yes", "on"}
         self.lightweight_mode = lightweight_mode
+        dataset_path = config.DATASET_PATH or str(DATASET_PATH)
+        admin_answers_path = BASE_DIR / "data" / "admin_answers.txt"
+        if admin_answers_path.exists():
+            active_path = BASE_DIR / "data" / ".active_university.txt"
+            active_path.write_text(
+                Path(dataset_path).read_text(encoding="utf-8")
+                + "\n"
+                + admin_answers_path.read_text(encoding="utf-8"),
+                encoding="utf-8",
+            )
+            dataset_path = str(active_path)
         self.search = SemanticSearchEngine(
-            dataset_path=str(DATASET_PATH),
+            dataset_path=dataset_path,
             embedding_model=None if lightweight_mode else get_embedding_model(),
             confidence_threshold=CONFIDENCE_THRESHOLD,
             lightweight=lightweight_mode,
+            
         )
+        self.dataset_path = Path(dataset_path)
+        self._dataset_mtime = self.dataset_path.stat().st_mtime_ns
         self.known_query_terms = set(self.KNOWN_QUERY_TERMS)
         if not self.lightweight_mode:
             self.known_query_terms.update(self._build_dataset_vocabulary())
@@ -598,10 +677,20 @@ class ChatEngine:
         self.sentiment = get_sentiment_service()
         self.speech = get_speech_service(os.getenv("VOSK_MODEL_PATH"))
 
+    def reload(self) -> None:
+        self.__init__()
+    def check_dataset_updates(self) -> None:
+        current_mtime = self.dataset_path.stat().st_mtime_ns
+
+        if current_mtime != self._dataset_mtime:
+            print("Dataset changed. Reloading chatbot knowledge...")
+            self.reload()
+            self._dataset_mtime = current_mtime
+
     def _build_dataset_vocabulary(self) -> set[str]:
         vocabulary: set[str] = set()
-        for document in self.search.documents:
-            for token in re.findall(r"[a-z0-9']+", document.lower()):
+        for document_text in self.search.document_texts:
+            for token in re.findall(r"[a-z0-9']+", document_text.lower()):
                 if len(token) >= 2:
                     vocabulary.add(token)
         return vocabulary
@@ -636,12 +725,12 @@ class ChatEngine:
         suggestions: set[str] = set(seed_suggestions)
 
         token_frequency: dict[str, int] = {}
-        for document in self.search.documents:
-            for token in re.findall(r"[a-z0-9']+", document.lower()):
+        for document_text in self.search.document_texts:
+            for token in re.findall(r"[a-z0-9']+", document_text.lower()):
                 token_frequency[token] = token_frequency.get(token, 0) + 1
 
-        for document in self.search.documents:
-            chunks = re.split(r"[\n\.!?;:]+", document.lower())
+        for document_text in self.search.document_texts:
+            chunks = re.split(r"[\n\.!?;:]+", document_text.lower())
             for chunk in chunks:
                 tokens = [token for token in re.findall(r"[a-z0-9']+", chunk) if token]
                 if not tokens:
@@ -815,39 +904,6 @@ class ChatEngine:
         )
 
         return has_scholarship and has_apply
-
-    def _build_scholarship_reply(self, target_language: str) -> str:
-        if target_language == "hi":
-            return (
-                "स्कॉलरशिप के लिए आवेदन करने का तरीका:\n"
-                f"लिंक खोलें: {self.SCHOLARSHIP_URL}\n"
-                "1. ऑनलाइन scholarship application form भरें।\n"
-                "2. जरूरी documents जमा करें (transcripts, essays, recommendation letters)।\n"
-                "3. eligibility criteria पूरा करें (GPA/Enrollment status)।\n"
-                "4. deadline से पहले apply करें (आमतौर पर Fall semester के लिए 15 March के आसपास)।\n"
-                "Merit-based और need-based scholarships उपलब्ध हैं।"
-            )
-
-        if target_language == "te":
-            return (
-                "స్కాలర్‌షిప్‌కు అప్లై చేయడానికి విధానం:\n"
-                f"ఈ లింక్ ఓపెన్ చేయండి: {self.SCHOLARSHIP_URL}\n"
-                "1. ఆన్‌లైన్ scholarship application form పూర్తి చేయండి.\n"
-                "2. అవసరమైన documents అప్లోడ్/సబ్మిట్ చేయండి (transcripts, essays, recommendation letters).\n"
-                "3. eligibility criteria పూర్తి చేయండి (GPA/Enrollment status).\n"
-                "4. deadline కి ముందే apply చేయండి (సాధారణంగా Fall semester కోసం March 15 ప్రాంతంలో).\n"
-                "Merit-based మరియు need-based scholarships అందుబాటులో ఉన్నాయి."
-            )
-
-        return (
-            "To apply for scholarships:\n"
-            f"Visit this link: {self.SCHOLARSHIP_URL}\n"
-            "1. Complete the scholarship application form online.\n"
-            "2. Submit required documents (transcripts, essays, recommendation letters).\n"
-            "3. Meet the eligibility criteria (GPA requirements, enrollment status).\n"
-            "4. Apply before deadlines (typically around March 15 for fall semester).\n"
-            "Merit-based and need-based scholarships are available."
-        )
 
     def _contains_abusive_language(self, original_question: str, english_question: str) -> bool:
         normalized_original = re.sub(r"\s+", " ", original_question.lower()).strip()
@@ -1072,9 +1128,10 @@ class ChatEngine:
 
         previous_english = self.translation.to_english(previous_question, self.translation.detect_language(previous_question))
         previous_normalized = self._normalize_question_for_search(previous_english)
-        search_result = self.search.search(previous_normalized)
+        search_results = self.search.search(previous_normalized, top_k=1)
+        search_result = search_results[0] if search_results else None
 
-        if search_result.answer == FALLBACK_REPLY:
+        if not search_result:
             retry_message = (
                 "I'm sorry if that didn't help. I still need more detail to answer correctly. "
                 "Could you share the exact program, year, or category?"
@@ -1082,22 +1139,23 @@ class ChatEngine:
             return ChatResponse(
                 reply=self.translation.from_english(retry_message, target_lang=target_language),
                 sentiment="neutral",
-                confidence=round(search_result.confidence, 4),
+                confidence=0.0,
             )
 
         retry_message = (
             "I'm sorry if that didn't help. Let me try again. "
-            f"{search_result.answer} "
+            f"{search_result['text']} "
             "If you want, I can narrow this down to your specific course or year."
         )
 
         return ChatResponse(
             reply=self.translation.from_english(retry_message, target_lang=target_language),
             sentiment="neutral",
-            confidence=round(search_result.confidence, 4),
+            confidence=round(float(search_result.get("score", 0.0)), 4),
         )
 
     def ask(self, question: str, requested_language: Optional[str], history: Optional[list[ChatTurn]] = None) -> ChatResponse:
+        self.check_dataset_updates()
         conversation_history = history or []
         target_language = self.translation.resolve_language(requested_language, question)
         normalized_input = self._normalize_user_input(question)
@@ -1149,35 +1207,72 @@ class ChatEngine:
                 confidence=1.0,
             )
 
-        if self._is_scholarship_apply_intent(question, normalized_english_question):
-            return ChatResponse(
-                reply=self._build_scholarship_reply(target_language),
-                sentiment="neutral",
-                confidence=0.99,
-            )
+        started = time.perf_counter()
+        scholarship_apply_intent = self._is_scholarship_apply_intent(question, normalized_english_question)
+        retrieval_query = normalized_english_question
+        if scholarship_apply_intent:
+            retrieval_query += " tuition merit eligibility seats 75% 50% 25% V-SAT CGPA"
 
-        search_result = self.search.search(normalized_english_question)
+        search_results = self.search.search(retrieval_query, top_k=3)
+        if scholarship_apply_intent:
+            search_results.sort(
+                key=lambda result: (
+                    "scholarship" in str(result.get("topic", "")).lower(),
+                    float(result.get("score", 0.0)),
+                ),
+                reverse=True,
+            )
+        top_result = search_results[0] if search_results else None
+        english_answer, llm_confidence = llm.generate(normalized_english_question, search_results)
+        decision = handle_query(normalized_english_question, top_result, english_answer, llm_confidence)
         sentiment = self.sentiment.analyze(normalized_english_question)
 
         use_binary_format = (
-            search_result.answer != FALLBACK_REPLY
+            english_answer != "NOT_FOUND"
             and self._is_yes_no_question(normalized_english_question)
         )
 
         if use_binary_format:
-            english_reply = self._format_binary_reply(search_result.answer)
+            english_reply = self._format_binary_reply(english_answer)
         else:
-            english_reply = self.sentiment.apply_empathy(search_result.answer, sentiment)
+            english_reply = self.sentiment.apply_empathy(english_answer, sentiment)
+
+        ticket = None
+        if decision.route == "HUMAN":
+            ticket = create_ticket(
+                normalized_english_question,
+                english_answer if english_answer != "NOT_FOUND" else FALLBACK_REPLY,
+                decision,
+            )
+            english_reply = (
+                "Your question has been forwarded to university administration. "
+                "Please contact info@vignan.ac.in or 0863-2344700."
+            )
+        elif decision.route == "VERIFY":
+            english_reply += " Please confirm this information with university administration."
 
         localized_reply = self.translation.from_english(english_reply, target_lang=target_language)
 
-        if search_result.answer == FALLBACK_REPLY:
+        if english_answer == "NOT_FOUND":
             localized_reply = self.translation.from_english(FALLBACK_REPLY, target_lang=target_language)
 
+        source = str(top_result.get("source", "")) if top_result else ""
+        log_decision(
+            question,
+            normalized_english_question,
+            decision,
+            top_result.get("topic", "") if top_result else "",
+            time.perf_counter() - started,
+        )
         return ChatResponse(
             reply=localized_reply,
             sentiment=sentiment,
-            confidence=round(search_result.confidence, 4),
+            confidence=round(llm_confidence, 4),
+            route=decision.route,
+            trust=decision.trust,
+            factors=decision.factors,
+            source=source,
+            ticket=ticket,
         )
 
 
@@ -1213,8 +1308,50 @@ def chat(request: ChatRequest) -> ChatResponse:
     engine: ChatEngine = app.state.engine
     try:
         return engine.ask(request.question.strip(), request.language, request.history)
+    except llm.LLMConfigurationError as configuration_error:
+        raise HTTPException(status_code=503, detail=str(configuration_error)) from configuration_error
+    except llm.LLMProviderError as provider_error:
+        raise HTTPException(status_code=502, detail=str(provider_error)) from provider_error
     except Exception as chat_error:
         raise HTTPException(status_code=500, detail=f"Chat processing failed: {chat_error}") from chat_error
+
+
+@app.post("/ask", response_model=ChatResponse)
+def ask_alias(request: ChatRequest) -> ChatResponse:
+    return chat(request)
+
+
+@app.get("/admin/tickets")
+def admin_tickets(request: Request) -> list[dict]:
+    _require_admin(request)
+    return [ticket for ticket in _read_tickets() if ticket.get("status") == "open"]
+
+
+@app.post("/admin/tickets/{ticket_id}/resolve")
+def resolve_ticket(ticket_id: str, payload: ResolveRequest, request: Request) -> dict:
+    _require_admin(request)
+    tickets = _read_tickets()
+    ticket = next((item for item in tickets if item.get("id") == ticket_id), None)
+    if ticket is None:
+        raise HTTPException(status_code=404, detail="Ticket not found")
+    ticket["answer"] = payload.answer
+    ticket["status"] = "resolved"
+    TICKETS_PATH.write_text(json.dumps(tickets, indent=2), encoding="utf-8")
+    answers_path = BASE_DIR / "data" / "admin_answers.txt"
+    with answers_path.open("a", encoding="utf-8") as answer_file:
+        answer_file.write(
+            "\n-----\nCATEGORY: FAQ\nTOPIC: Resolved question\nSOURCE: admin\nTYPE: approved_faq\n"
+            f"UPDATED: {datetime.utcnow().date().isoformat()}\nQ: {ticket['query']}\nA: {payload.answer}\n"
+        )
+    return ticket
+
+
+@app.post("/admin/reload")
+def admin_reload(request: Request) -> dict:
+    _require_admin(request)
+    engine: ChatEngine = app.state.engine
+    engine.reload()
+    return {"status": "reloaded", "documents": len(engine.search.documents)}
 
 
 @app.get("/suggest", response_model=SuggestResponse)
